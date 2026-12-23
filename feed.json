@@ -1,33 +1,11 @@
 {
-  "collectedAt": "2026-12-23T16:31:27.938740Z",
+  "collectedAt": "2026-12-23T21:54:37.553118Z",
   "lookbackHours": 26,
-  "windowStart": "2026-12-22T14:31:27.938740Z",
+  "windowStart": "2026-12-22T19:54:37.553118Z",
   "channelsTracked": 15,
   "channelsFailed": [],
-  "videoCount": 8,
+  "videoCount": 5,
   "videos": [
-    {
-      "channel": "Y Combinator",
-      "priority": "high",
-      "videoId": "EgWnOHcr_XQ",
-      "publishedAt": "2026-12-22T15:00:07Z",
-      "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
-      "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
-      "durationSeconds": 1751,
-      "duration": "29:11",
-      "description": "Xendit (S15) works on the payments infrastructure for Southeast Asia, processing about $70 billion across seven countries. \n\nAt Startup School Taipei, co-founder and CEO Moses Lo sat down with YC General Partner Ankit Gupta to share how two pivots led Xendit from Bitcoin remittances to payments infrastructure, what real product-market fit feels like, and how a dedicated experiments team helps bring AI into a heavily regulated industry. \n\nhttps://www.xendit.co\n\nChapters:\n00:00 — The Hackathon That Started Xendit\n03:00 — From Bitcoin Remittances to an E-Wallet\n06:19 — Building a Payments API With Lego\n09:47 — What Real Product-Market Fit Feels Like\n13:03 — From Building the Product to Building the Company\n16:07 — Bringing AI Into a Regulated Business\n19:58 — Why Build in Southeast Asia?\n23:03 — Learning to Think in Billions\n26:04 — Optimize for Learning, Not Salary\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs"
-    },
-    {
-      "channel": "AI with Thiru",
-      "priority": "high",
-      "videoId": "EmeR1BsKaiY",
-      "publishedAt": "2026-12-22T15:27:57Z",
-      "title": "Skydive Available For All | Mac & windows😱",
-      "url": "https://www.youtube.com/watch?v=EmeR1BsKaiY",
-      "durationSeconds": 624,
-      "duration": "10:24",
-      "description": "LEARN & GROW \n\nJoin the Gen AI Program\nhttps://becomeaneagle.edgeone.app/?form=form_thiru-interest-youtube\n\n1:1 Mentorship\nhttps://topmate.io/thirumurugan_r\n\nCONNECT WITH ME\n\nInstagram: https://www.instagram.com/ai_with_thiru\n\nLinkedIn: https://www.linkedin.com/in/thirumurugan-r-85a41b24a\n\nGitHub: https://github.com/Thirumurugan240\n\nOpenAI Skydive is here The future of AI-powered computer automation is getting real.\n\nIn this tutorial, we'll explore:\n\n1. What is OpenAI Skydive and how does it work?\n2. How to set up and access Skydive using ChatGPT.\n3. Control your computer using natural language and voice commands.\n4. Explore real-time AI computer automation with practical demos.\n5. Understand its capabilities, limitations, and the future of AI agents.\n\nSubscribe to AI with Thiru for more AI tutorials, tools, and practical AI engineering content!\n\nIf you want to learn ML, DL, NLP, Gen AI, AI Agents, and Agentic AI in Tamil, subscribe now.\n\nOpenAI Skydive tutorial, what is OpenAI Skydive, how to use OpenAI Skydive, OpenAI Skydive full tutorial, Skydive AI explained, ChatGPT computer control, AI controlling computer, AI computer use technology, real time AI automation, AI agents tutorial, autonomous computer agents, OpenAI latest AI tools, AI tools in Tamil\n\n#OpenAISkydive #OpenAI #SkydiveAI #ChatGPT #AIAgents #ComputerAutomation #AITools #AIEngineering #AITutorial #TamilTech #AIinTamil #AIwithThiru"
-    },
     {
       "channel": "Tech With Tim",
       "priority": "high",
@@ -55,33 +33,11 @@
       "priority": "high",
       "videoId": "aBE1YsttnYQ",
       "publishedAt": "2026-12-23T15:15:54Z",
-      "title": "The Future of Cybersecurity in the AI Era! (தமிழில்)",
+      "title": "One API Key Leaked! $6 Million காலி! 😱 | Cybersecurity Discussion(தமிழில்)",
       "url": "https://www.youtube.com/watch?v=aBE1YsttnYQ",
       "durationSeconds": 2056,
       "duration": "34:16",
       "description": "Join our 6weeks GenAI architect course:\n🔗 https://becomeaneagle.edgeone.app/?form=form_manoj-interest-whatsapp\n\n1:1 Mentorship:\n🔗 https://topmate.io/the_ai_dude\n\nFollow and support me:\n📺 YouTube –    / @theaidude-tamil  \n📸 Instagram –   / the_ai_dude  \n💼 LinkedIn –   / manojkumar-vasudevan-6369b1131\n\nWhat is the future of cybersecurity in the AI era?\n\nIn this exclusive Tamil podcast, Sathyan, a cybersecurity expert, shares his valuable insights into the evolving world of cybersecurity, emerging digital threats and the future of digital security.\n\nWhether you're a student, IT professional, AI enthusiast, ethical hacker or business owner, this conversation offers an expert perspective on the changing cybersecurity landscape and what lies ahead.\n\nWatch the full podcast to understand the future of cybersecurity!\n\n#cybersecurity  #artificialintelligence  #tamilpodcast  #ethicalhacking  #cybersecuritytamil  #aidude #futureofcybersecurity"
-    },
-    {
-      "channel": "Raj Shamani",
-      "priority": "medium",
-      "videoId": "EOikDa1Yuho",
-      "publishedAt": "2026-12-22T15:47:44Z",
-      "title": "Peyush Bansal On Startup, IPO, Business, Money & India | Lenskart | FO604 Raj Shamani",
-      "url": "https://www.youtube.com/watch?v=EOikDa1Yuho",
-      "durationSeconds": 14939,
-      "duration": "4:08:59",
-      "description": "Download Porter here: https://porter.in/enterprise\n\n--------------\n\nTo know more about our Styling Partner Levi’s, Checkout:-  https://levi.in/?srsltid=AYCX9vKN1wQB...\n\n--------------\n\nGet your hand-picked playbook here: https://www.figuringout.co/pdf/fo-604\n\n--------------\n\nGuest Suggestion Form: https://forms.gle/bnaeY3FpoFU9ZjA47\n\n--------------\n\nDesign Your Own Podcast Episode: https://forms.gle/sx8iyUF9vnqhgvru7\n\n--------------\n\nDisclaimer: This video is intended solely for educational purposes and opinions shared by the guest are her personal views. We do not intent to defame or harm any person/ brand/ product/ country/ profession mentioned in the video. Our goal is to provide information to help audience make informed choices. The media used in this video are solely for informational purposes and belongs to their respective owners.\n\n---------------\nOrder 'Build, Don't Talk' (in English) here: https://amzn.eu/d/eCfijRu\nOrder 'Build Don't Talk' (in Hindi) here: https://amzn.eu/d/4wZISO0\n\n--------------\n\nSubscribe To Our Other YouTube Channels:-\n\nhttps://www.youtube.com/@rajshamaniclips\n\nhttps://www.youtube.com/@RajShamani.Shorts\n\n🎧 Stream Figuring Out episodes on Spotify: \nhttps://open.spotify.com/show/736rhmW7vilNgkFFo8aDz4\n\n📺 Watch Figuring Out episodes on YouTube:\nhttps://youtube.com/playlist?list=PLE0Jo6NF_JYO5-phess8GKafKMtPv3tfZ\n\n---------------\nTimestamps:\n00:00 — Intro\n04:56 — Why He Stopped Doing Shark Tank India\n17:35 — Hiring Instincts & Spotting Winning Founders\n22:59 — Joint Family, Childhood & His Father\n40:29 — After Class 12: Disappointment & Leaving Home for College Abroad\n1:01:16 — Campus Placements & the Microsoft Internship\n1:14:12 — Giving Back, Privilege & His Relationship with Money\n1:23:49 — Why He Stopped Angel Investing & Why India Lacks Global Companies\n1:39:09 — Pressure to Make Money, Fundraising & Going Global\n1:48:17 — Acquiring Owndays & the \"Made in India\" Question\n2:13:42 — Smart Glasses & the Future of the Phone\n2:19:22 — The Dinner That Made Him Quit Microsoft\n2:23:31 — Returning to India: His First Business & the Lenskart Idea\n2:37:45 — Lenskart's Culture: Ownership, Performance & Customer Love\n3:02:26 — Home Eye Tests, Supply Chain & a Factory Built During COVID\n3:16:41 — Long-Term Metrics, Investors & the Road to the IPO\n3:40:40 — Handling Critics, Unreasonableness & Firing People\n3:57:27 — Building Smart Glasses Against Everyone's Advice\n4:02:56 — One Piece of Advice Nobody Should Follow\n4:05:04 — The Personal Cost of Becoming Peyush Bansal\n4:07:27 — BTS\n4:08:08 — Outro\n\n---------------\n\nIIn this episode of Figuring Out with Raj Shamani, we sit down with Peyush Bansal, Chairman, MD & CEO of Lenskart, for an honest conversation about building one of India's biggest eyewear brands.\n\nFrom being bullied as a child and failing to crack IIT to leaving Microsoft, building Lenskart, surviving IPO backlash and betting on AI glasses, Peyush shares the biggest turning points of his journey.\n\nWe also explore his unconventional approach to entrepreneurship and why he believes being unreasonable is the number one trait of a founder.\n\nA conversation about ambition, resilience and the price of building something extraordinary.\n\nSubscribe for more such conversations.\n\n---------------\n\nMy gear for shooting this video: \n\nCanon EOS 200D II 24.1MP DSLR Camera: https://amzn.to/3GuiPFK\nCanon EF50MM F/1.8 STM Lens: https://amzn.to/3WZOSoi\nCanon EF-S 18-55mm f/3.5-5.6: https://amzn.to/3ZpKBMy\nYunteng Aluminium Tripod (Vct-690, Black): https://amzn.to/3ItEzV0\nZoom H6 All Black (2020 Version): https://amzn.to/3irUCIf\nShure SM7B Cardioid Vocal Dynamic Microphone: https://amzn.to/3GPimiM\nShure MV7 USB Podcast Microphone: https://amzn.to/3Xjy63d\nGODOX SL150II 150W LED Video Light: https://amzn.to/3XeN0aL\n\n------------------\n\nAbout Raj Shamani\nRaj Shamani is an entrepreneur and the host of the Figuring Out Podcast. He sits down with experts, athletes, celebrities, billionaires, and world leaders to break down how they actually win: money, business, mindset, relationships, and life. He's also a bestselling author, speaker, and angel investor. His work sits at the intersection of business, psychology, and human behaviour.\n\nTo Know More,\nFollow Raj Shamani On ⤵︎\n\nInstagram @RajShamani\nhttps://www.instagram.com/rajshamani/\n\nTwitter @RajShamani\nhttps://twitter.com/rajshamani\n\nFacebook @ShamaniRaj\nhttps://www.facebook.com/shamaniraj\n\nLinkedIn - Raj Shamani\nhttps://www.linkedin.com/in/rajshamani/\n\n•   •   •\n\n#Podcast #FiguringOut #RajShamani #peyushbansal #lenskart #business #entrepreneurship \n\nAbout Figuring Out\nFiguring Out Podcast is a Candid Conversations University where Raj Shamani brings raw conversations with the Top 1% in India."
-    },
-    {
-      "channel": "Jay Shetty Podcast",
-      "priority": "low",
-      "videoId": "L2mps061q34",
-      "publishedAt": "2026-12-22T16:30:15Z",
-      "title": "Do This Every Time You Feel Guilty for Putting Yourself First",
-      "url": "https://www.youtube.com/watch?v=L2mps061q34",
-      "durationSeconds": 2998,
-      "duration": "49:58",
-      "description": "The guilt you carry may be a rule you learned before you could talk. It kept you safe then. Now it is hurting you.\n\nIn this episode, Dr. Gabor Maté and Jay Shetty talk about why so many of us still feel guilty, ashamed or afraid long after the reason is gone. Gabor tells an old legend of a toddler, a royal diamond and a burning coal, and explains why guilt is an early friend whose advice was meant for a two-year-old.\n\nHe shares what he envies about a man who has spent 20 years on death row, why the top regret of the dying is that they were not themselves, and the story of a man who ate two dinners a day for years so that he would not disappoint anyone.\n\nLearn why the pain of fitting in can be worse than the pain of being yourself. And learn the simple practice Gabor gives for noticing when you are not being authentic.\n\nThe full episode shot February 2024 can be found here: https://youtu.be/gsy-qmDtXuw\n\nJAY'S DAILY WISDOM DELIVERED STRAIGHT TO YOUR INBOX\nJoin 900,000+ readers discovering how small daily shifts create big life change with my free newsletter. Subscribe https://news.jayshetty.me/subscribe\n\nChapters\n0:00 Why you feel guilty when you did nothing wrong\n3:14 The toddler, the diamond and the burning coal\n6:01 Being rejected vs. losing yourself: pick your pain\n11:01 Can broken people be fixed?\n13:20 What Gabor envies about a man on death row\n15:15 How we lose touch with our true selves\n18:13 The small, still voice you stopped hearing\n21:14 You can be yourself or be accepted, not both\n23:24 Notice the no you never say\n25:16 Why shame and fear run so many lives\n28:35 How a child learns that silence is safe\n32:55 Why some people never ask for help\n37:28 The top regret of the dying\n38:08 The man who ate two dinners a day\n41:28 When emotions turn into illness\n43:32 Is some trauma worse than others?\n45:45 Why some dying people feel more alive\n47:34 You never stop growing\n48:34 Gabor's wish for all of us\n\nWatch new episodes on Netflix & Spotify 🎙️\nNetflix - https://jayshettypodcast.com/Netflix\nSpotify - https://jayshettypodcast.com/Spotify\n\nEpisode Resources:\nThe Myth Of Normal: https://www.amazon.com/Myth-Normal-Illness-Healing-Culture/dp/0593083881\nhttps://www.facebook.com/drgabormate/\nhttps://twitter.com/drgabormate\nhttps://www.instagram.com/gabormatemd/\nhttps://drgabormate.com/"
     },
     {
       "channel": "Jay Shetty Podcast",
@@ -93,6 +49,17 @@
       "durationSeconds": 2828,
       "duration": "47:08",
       "description": "Trying to fix your partner can be the very thing that keeps them stuck. And success won't make the right person love you more.\n\nIn this episode, Radhi Devlukia-Shetty and Jay Shetty talk about what they love most about each other, what gets under their skin, and what happens when one person wants to fight it out and the other goes quiet.\n\nRadhi shares why being seen as the perfect partner feels suffocating. Jay admits wanting Radhi to love him more for his success, and what happened when Radhi didn't budge.\n\nThey also look back on seven years of moving countries and homes, a time when they were close to being broke, and months spent apart that showed them what they were missing.\n\nLearn why going silent doesn't mean your partner cares less. And learn the four questions Jay recommends asking each other before small gaps grow.\n\nThe full episode shot February 2023 can be found here: https://youtu.be/dGLbCOTkVnk\n\nJAY'S DAILY WISDOM DELIVERED STRAIGHT TO YOUR INBOX\nJoin 900,000+ readers discovering how small daily shifts create big life change with my free newsletter. Subscribe https://news.jayshetty.me/subscribe\n\nChapters\n0:00 Why Fixing Your Partner Keeps Them Broken\n2:05 What We Love Most About Each Other\n2:43 The Annoying Habit Radhi Calls Out\n4:45 How Much of Our Marriage We Share\n7:09 Why Radhi Hates Looking Perfect\n10:26 Venting, Hiding or Exploding\n11:48 Seven Years of Moving and Change\n13:46 Four Months From Being Broke\n15:26 Parent, Child or Partner?\n20:20 How Sad to Never Truly Connect\n22:09 Your Partner Is Your Guru\n25:18 Would Success Make You Love Me More?\n26:25 The Honest Feedback Only a Partner Gives\n28:50 What We Stopped Prioritizing\n30:41 Why Netflix Nights Are Not Date Nights\n35:18 The Lists That Block the Right Person\n39:58 What Time Apart Taught Us\n43:35 The Three-Day Monthly Reset\n45:51 Four Questions to Keep You Close\n\nWatch new episodes on Netflix & Spotify 🎙️\nNetflix - https://jayshettypodcast.com/Netflix\nSpotify - https://jayshettypodcast.com/Spotify\n\nEpisode Resources:\n8 Rules of Love - https://8rulesoflove.com"
+    },
+    {
+      "channel": "Dr David Jockers",
+      "priority": "low",
+      "videoId": "VOIQpTsUoHw",
+      "publishedAt": "2026-12-23T18:04:37Z",
+      "title": "If I Had Only 7 Days To Kill Insulin Belly, I’d Do This",
+      "url": "https://www.youtube.com/watch?v=VOIQpTsUoHw",
+      "durationSeconds": 891,
+      "duration": "14:51",
+      "description": "✅Free 7 Day Fat Burning QuickStart Guide:  https://shorturl.at/5uQvV\n✅Core Nutrients:  https://shorturl.at/ODkNn\n✅Glycemic Synergy:  https://store.drjockers.com/products/glycemic-synergy\n✅Cortisol Defense:  https://store.drjockers.com/products/cortisol-defense\n\nInsulin belly is the stubborn weight gain around the midsection caused by high circulating insulin levels. \n\nThis video explains simple steps to get rid of it. This includes a 10-minute walk, sleep cycle fix, diet combined into the 7 days protocol.\n\n⏱️ TIMESTAMPS\n00:00 🔥 How to Get Rid of Insulin Belly\n00:29 ⏳ Day 1–2: Fasting & Clean Eating\n03:41 🥩 Day 3–4: Protein, Walking & Strength Training\n07:40 😴 Day 5–6: Better Sleep & Daily Habits\n10:40 📏 Day 7: Measure Your Progress\n11:44 💊 Supplements for Blood Sugar & Insulin\n13:44 🙏 Final Tips & Prayer\n\n✅ Subscribe to my Channel:  https://www.youtube.com/djockers\n\n✅ Listen to my Podcast on Apple, and leave a review! \nApple Podcast - https://podcasts.apple.com/us/podcast/dr-jockers-functional-nutrition/id1497791107\n\n✅ Watch on Spotify: https://open.spotify.com/show/37gaDSJMuE9fKo2PRZrSkw\n\nIMPORTANT: Some product links are affiliate links which means if you buy something we’ll receive a small commission.\n\nAFFILIATE DISCLAIMER: Please see the link for our disclaimer policy for all of our videos on the Dr. Jockers YouTube Channel and Dr. Jockers Functional Nutrition Podcast. Thank you for supporting the channel!\n-- https://drjockers.com/drjockers-com-affiliate-disclosure/"
     }
   ]
 }
